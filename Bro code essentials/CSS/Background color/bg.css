@@ -1,0 +1,24 @@
+body{
+    background-color: #212227;
+}
+
+p{
+    font-size: larger;
+}
+
+#p1{
+    color: fuchsia;
+}
+
+#p2{
+    color: #2db2f0;
+}
+
+#p3{
+    color: hsl(160, 100%, 50%);
+}
+
+#p4{
+    color: hsl(91, 100%, 71%);
+}
+

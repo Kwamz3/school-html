@@ -1,0 +1,13 @@
+p{
+    font-family: monospace, 'Courier New', Courier, monospace;
+    font-size: 150px;
+    font-weight: bold;
+    text-shadow: 3px 3px 5px rgb(255, 196, 0), -3px -3px 5px hsl(189, 100%, 50%);
+}
+
+#box1{
+    height: 300px;
+    width: 300px;
+    background-color: rgb(204, 204, 204);
+    box-shadow: 3px 3px 5px;
+}

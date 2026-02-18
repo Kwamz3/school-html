@@ -1,0 +1,11 @@
+h1{
+    border: 3px, solid, rgb(40, 196, 40);
+    border-radius: 3px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+p{
+    border: 3px, solid, rgb(48, 74, 243) ;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 3px;
+}

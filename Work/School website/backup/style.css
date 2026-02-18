@@ -1,0 +1,14 @@
+#backdrop img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1920px;
+    height: 486px;
+}
+
+#logo img{
+    position: absolute;
+    top: 17px;
+    left: 165px;
+}
+   

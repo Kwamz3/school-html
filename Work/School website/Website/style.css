@@ -1,0 +1,47 @@
+body{
+    max-width: 500px;
+    background-color: hsl(0, 0%, 100%);
+}
+
+#backdrop{
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    opacity: 1.8;
+}
+
+#backdrop img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1920px;
+    height: 486px;
+    z-index: 2;
+}
+
+#links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+#links a {
+    text-decoration: none; 
+    list-style-type: none;
+    position: relative;
+    left: 1100px;
+}
+
+.nav{
+    display: flex;
+    width: 100%;
+    margin-left: 4rem;
+    margin-right: 4rem;
+    position: relative;
+    z-index: 3;
+}
+
+.nav li{
+    color: white;
+}
