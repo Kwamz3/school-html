@@ -1,30 +1,32 @@
-/* body {
+body{
     font-family: "lucida sans", sans-serif;
     margin: 0;
     padding: 0;
-        }
-header {
-    background-color: #8097ff;
+}
+
+header{
+    background-color: hsl(25, 100%, 78%);
     color: white;
     padding: 15px;
     text-align: center;
-        }
-nav a {
+}
+
+nav a{
     margin: 0 10px;
     color: rgb(0, 0, 0);
     text-decoration: none;
-        }
-section {
+}
+
+section{
     padding: 20px;
 }
 
-footer {
-    background-color: #333;
+footer{
+    background-color: hsl(0, 2%, 12%);
     color: white;
     text-align: center;
     padding: 10px;
     position: fixed;
     bottom: 0;
     width: 100%;
-} */
-
+}
